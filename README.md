@@ -1,4 +1,4 @@
-# Of Flowers and Metals 
+# Of Flowers And Metals 
 a small space ive woven into the web, where i try to make a world where i can exist
 
 --- ..-. .- -- / 0 \ -- .- ..-. ---
